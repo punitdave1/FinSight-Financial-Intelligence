@@ -1,0 +1,2 @@
+# Data dictionary
+One row per synthetic revenue transaction with allocated expenses. id: unique integer; month: YYYY-MM; year: calendar year; division and region: reporting dimensions. All monetary columns in INR: revenue, cogs, variable_opex, fixed_opex, depreciation, interest, budget_revenue, budget_cost. Budget cost represents operating costs excluding depreciation and interest. These are management reporting allocations, not double-entry ledger postings.
